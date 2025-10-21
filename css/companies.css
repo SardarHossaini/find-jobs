@@ -1,0 +1,43 @@
+#navbar{
+    height: 50vh;
+}
+#header{
+    margin-top: 30px;
+}
+#body{
+    padding-bottom: 60px;
+}
+#box-company{
+    margin: 20px 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px;
+    background-color: white;
+    border-radius: 15px;
+}
+#box-company img{
+    width: 65px;
+    box-shadow: 0 0 1px 1px rgb(180, 180, 180);
+    border-radius: 50%;
+}
+#box-company img:hover{
+    box-shadow: 0 0 3px 1px rgb(126, 126, 126);
+}
+#box-company #text-contant{
+    display: inline-block;
+    padding: 15px 0 0 20px;
+}
+#box-company #text-contant p{
+    color: #aaa;
+    font-size: 13px;
+}
+#box-company #text-contant a{
+    text-decoration: none;
+    color: black;
+}
+#box-company #text-contant a:hover{
+    text-decoration: underline;
+    color: blue;
+}

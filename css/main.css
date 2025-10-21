@@ -1,0 +1,331 @@
+/* ################### head ################# */
+*{
+    padding: 0;margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#navbar{
+    background-image: url("../image/b1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 90vh;
+    color: rgb(22,119, 200);
+}
+#navbarIcon{
+    display: none;
+}
+#off-title #companyName{
+    text-decoration: none;
+}
+nav div a img{
+    width: 50px;
+    border-radius: 25px;
+}
+nav div a img:hover{
+    box-shadow:0 0 10px 3px rgb(22,119, 200);
+}
+.navbar-nav a,.navbar-nav .dropdown{
+    color: rgb(22,119, 200) !important;
+    margin: 1px !important;
+    border-radius: 10px !important;
+    text-decoration: none;
+}
+.nav-item:hover,#active,.navbar-nav .dropdown a:hover{
+    background-color: rgb(22,119, 200);
+    color: white !important;
+    border-radius: 10px;
+}
+.navbar-text a{
+    text-decoration: none;
+    color: rgb(22,119, 200) !important;
+    padding: 5px;
+    border: 1px solid rgb(22,119, 200);
+    border-radius: 7px;
+}
+.navbar-text a:hover{
+    background-color: rgb(22,119, 200);
+    color: white !important;
+}
+#header{
+    display: flex;
+    align-content: center;
+    margin-top: 80px;
+}
+#header #cont{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+#header #cont h1{
+   width: 63%;
+   text-align: center;
+   font-size: 43px;
+}
+#search{
+    width: 60%;
+}
+#search input{
+    backdrop-filter: blur(7px);
+    background-color: rgba(207, 194, 194, 0.3);
+    color: rgb(22,119, 200);
+}
+#search div{
+    background-color: rgb(22,119, 200);
+    color: white;
+}
+/* ################### body ################# */
+#body{
+    background-color: #efefef;
+    padding-top: 80px;
+}
+#bodybox{
+    padding: 20px 80px 60px 80px;
+    box-shadow: 0 0 15px 1px #747474;
+    background-color: white;
+    border-radius: 9px;
+}
+#bodybox #box{
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    padding-top: 30px;
+}
+#bodybox #box #t1{
+    text-align: left;
+}
+#bodybox #box #t2{
+    text-align: right;
+    padding-right: 30px;
+}
+#bodybox #w1{
+    margin: 35px 0;
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+#w1 #img span{
+    font-size: 20px;
+    margin: 10px 0 0 10px;
+    color: #777;
+    background-color: #ccc;
+    padding: 15px;
+    border-radius: 50%;
+}
+#w1 #img img{
+    width: 65px;
+    height: 65px;
+    margin-right: 10px;
+}
+#w1 #text1{
+    margin-top: 13px;
+}
+#w1 #text1 #p1{
+    font-weight: bolder;
+    padding: 0;margin: 1px;
+}
+#w1 #text1 #p2{
+    color: #777;
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#w1 #text2{
+    margin-top: 23px;
+    text-align: right;
+}
+#w1 #text2 #sheet{
+    color: #777;
+    font-size: 20px;
+    margin-right: 15px;
+}
+#w1 #text2 #bookmark{
+    color: #444;
+    background-color: #ccc;
+    font-size: 20px;margin-right: 15px;
+    padding: 8px;
+    border-radius: 50%;
+}
+#linkj{
+    text-align: center;
+}
+#w2{
+    margin-top: 60px;
+}
+#w2 #com img{
+   border-radius: 6px;
+}
+#labal{
+    background-color: rgb(22,119, 200);
+    border-radius: 10px;
+    padding: 60px 60px;
+    color: white;
+}
+#labal #pragraph{
+    margin-top: 30px;
+}
+#pragraph p{
+    font-size: 16px;
+    margin: 15px 0;
+}
+#pragraph #btn3{
+    border-radius: 30px;
+    margin-top: 30px;
+    background-color: white;
+    color: rgb(22,119, 200);
+}
+#pragraph #btn3:hover{
+    color: white;
+    background-color:rgb(22,119, 200);
+    border: 1px solid white;
+}
+#img-resume{
+    justify-content: center;
+    align-items: center;
+}
+#ti{
+    text-align: center;
+    margin-bottom: 60px;
+}
+#btn2{
+    border-radius: 35px;
+    padding: 10px 20px;
+    color: white;
+    background-color: rgb(22,119, 200);
+}
+#btn2:hover{
+    color: rgb(22,119, 200);
+    background-color: white;
+    border: 1px solid rgb(22,119, 200);
+}
+#compan{
+    padding-bottom: 50px;
+}
+#compan img{
+    width: 90%;
+    padding: 10px;
+    background-color: #fafafa;
+    box-shadow: 0 0 2px 0px #aaa;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+#compan img:hover{
+    transform: translate(-2px,-15px);
+    box-shadow: 0 0 14px 2px #aaa;
+}
+#w3{
+    color: white;
+    background-color: rgb(22,119, 200);
+    padding-top:60px;
+}
+#boox1 h5{
+    line-height: 30px;
+}
+#boox1 #plays{
+    height: auto;
+    padding: 5px 10px;
+    transition: 0.4s;
+}
+#boox1 #plays:hover{
+    transform: translate(0px,-13px);
+}
+#boox1 img{
+    width: 48%;
+}
+#boox2{
+    justify-content: center;
+    align-items: flex-end;
+}
+/* ################### footer ################# */
+#footer{
+    background-color: rgb(22,119, 200);
+    padding: 80px 0px 40px 0;
+    color: #eee;
+    box-shadow: 0 -1px 10px 1px #666;
+}
+#footer img{
+    width: 47px;
+    border-radius: 50%;
+}
+#logo_link{
+    align-items: center;
+    text-decoration: none;
+    color: white;
+}
+#logo_link:hover{
+    text-decoration: none;
+}
+#logo_link img:hover{
+    box-shadow:0 0 10px 3px rgb(230, 226, 226);
+}
+#address{
+    margin-top: 50px;
+    color: rgb(202, 249, 255);
+}
+#footer span{
+    font-size: 30px;
+    margin: 2px 7px;
+    color: white;
+}
+#footer span:hover{
+    color: rgba(6, 238, 255, 0.8);
+}
+#line{
+    margin: 60px 0px 20px 10px;
+    width: 96%;
+    text-align: center;
+}
+#footer-list{
+    padding-top: 10px;
+}
+#list-title{
+    padding-bottom: 14px;
+    border-bottom: 1px solid white;
+    margin-bottom: 25px;
+}
+#sublist{
+    text-align: center;
+    margin: 10px 0;
+}
+#sublist ul{
+    list-style: none;
+    padding-right: 20px;
+}
+#sublist ul li{
+    padding: 10px;
+}
+#sublist ul li a{
+    text-decoration: none;
+    color: white;
+}
+#end2{
+    text-align: right;
+}
+#end2 #autor:hover,#sublist ul li a:hover{
+    color: rgba(6, 238, 255, 0.8);
+}
+#gotop{
+    position: fixed;
+    top: 90%;
+    right: 4%;
+    background-color: rgba(6, 238, 255, 0.8);
+    padding: 10px;
+    border-radius: 17px;
+    color: white;
+}
+@media (max-width:760px){
+    #header #cont h1{
+        width: 63%;
+        font-size: 30px;
+     }
+}
+@media (max-width:575px){
+    #compan img{
+        width: 20%;
+        display: inline-block;
+    }
+    #compan div a{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    #navbarIcon{
+        display: inline-block;
+    }
+}
